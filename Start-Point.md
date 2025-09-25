@@ -140,12 +140,6 @@ We welcome contributions! Please follow these steps:
 - Update documentation when needed
 - Test changes thoroughly
 
-## Documentation
-
-- [HTTPS Setup Guide](HTTPS_SETUP.md) - Detailed HTTPS configuration
-- [Production Setup](production-setup.md) - Complete production deployment guide
-- [AI Rules](AI_RULES.md) - Development guidelines and best practices
-
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
