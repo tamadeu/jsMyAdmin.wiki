@@ -25,13 +25,13 @@ jsMyAdmin is a modern, web-based MySQL administration tool built with Vue 3, Typ
 
 ## Screenshots
 
-![Dashboard](gh-images/dashboard.png)
+![Dashboard](https://github.com/tamadeu/jsMyAdmin/blob/main/gh-images/dashboard.png)
 *Modern dashboard with database overview*
 
-![Table Management](gh-images/tables.png)
+![Table Management](https://github.com/tamadeu/jsMyAdmin/blob/main/gh-images/tables.png)
 *Intuitive table management interface*
 
-![Records View](gh-images/records.png)
+![Records View](https://github.com/tamadeu/jsMyAdmin/blob/main/gh-images/records.png)
 *Efficient data browsing and editing*
 
 ## Prerequisites
